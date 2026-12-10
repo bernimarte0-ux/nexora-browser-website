@@ -10,9 +10,9 @@ window.NEXORA_CONFIG = Object.freeze({
   canal: 'Candidata a lanzamiento · prueba privada',
   fecha: '10 de diciembre de 2026',
   downloadUrl: '', // Ej.: './downloads/NEXORA_Setup_0.9.0.exe' o una URL HTTPS propia
-  installerFileName: '', // Ej.: 'NEXORA_Setup_0.9.0.exe'
-  installerSize: '', // Ej.: '165 MB' (no inventar tamaño)
-  sha256: '', // SHA-256 completo del archivo publicado; 64 caracteres hexadecimales
+  installerFileName: 'NEXORA-Browser-Pro-0.9.0-Windows-x64.exe', // Ej.: 'NEXORA_Setup_0.9.0.exe'
+  installerSize: '112.62 MB', // Ej.: '165 MB' (no inventar tamaño)
+  sha256: '702540DD2C45F56C08C92A28F3664249699E3A5D1F23E3A9F19B490305F945D0', // SHA-256 completo del archivo publicado; 64 caracteres hexadecimales
   supportEmail: '', // Email real cuando esté habilitado
   publisherName: '' // Nombre del editor verificado
 });
